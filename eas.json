@@ -1,0 +1,64 @@
+{
+    "cli": {
+        "version": ">= 13.2.0",
+        "appVersionSource": "remote"
+    },
+    "build": {
+        "development": {
+            "developmentClient": true,
+            "distribution": "internal"
+        },
+        "preview": {
+            "distribution": "internal"
+        },
+        "production": {},
+        "brand-a-preview": {
+            "extends": "preview",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-a"
+            },
+            "ios": {
+                "simulator": false
+            }
+        },
+        "brand-a-production": {
+            "extends": "production",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-a"
+            }
+        },
+        "brand-b-preview": {
+            "extends": "preview",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-b"
+            },
+            "ios": {
+                "simulator": false
+            }
+        },
+        "brand-b-production": {
+            "extends": "production",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-b"
+            }
+        },
+        "brand-c-preview": {
+            "extends": "preview",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-c"
+            },
+            "ios": {
+                "simulator": false
+            }
+        },
+        "brand-c-production": {
+            "extends": "production",
+            "env": {
+                "EXPO_PUBLIC_BRAND": "brand-c"
+            }
+        }
+    },
+    "submit": {
+        "production": {}
+    }
+}
